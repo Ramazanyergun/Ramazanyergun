@@ -1,11 +1,23 @@
 # 👋 Hi, I'm Ramazan Yergun
 
+<p align="left">
+  <a href="https://www.linkedin.com/in/ramazanyergun/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  </a>
+  <a href="https://www.instagram.com/yergunr/">
+    <img src="https://img.shields.io/badge/Instagram-E4405F?style=flat-square&logo=instagram&logoColor=white" alt="Instagram"/>
+  </a>
+  <a href="https://ramazanyergun.itch.io">
+    <img src="https://img.shields.io/badge/Itch.io-FA5C5C?style=flat-square&logo=itchdotio&logoColor=white" alt="Itch.io"/>
+  </a>
+  <a href="mailto:imaginationstudios.info@gmail.com">
+    <img src="https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email"/>
+  </a>
+</p>
+
 ### 🎮 Unity Game Developer | C# Programmer
 
 I'm a passionate **Unity Game Developer** focused on creating interactive experiences, developing gameplay mechanics, and bringing creative ideas to life through code.
-
-I enjoy exploring game development technologies, improving my programming skills, and building engaging gameplay experiences.
-
 ---
 
 ### 🚀 About Me
